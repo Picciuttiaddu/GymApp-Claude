@@ -1,0 +1,192 @@
+
+/*
+ * V14: MODERNIZED GLASS & HARDWARE DESIGN SYSTEM
+ */
+
+:root {
+  --app-height: 100%;
+  --brand-bg: #0A0A0C;
+  --brand-card: #121215;
+  --brand-accent: #8BE12F;
+  --brand-accent-glow: rgba(139, 225, 47, 0.25);
+  --brand-border: rgba(255, 255, 255, 0.08);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  position: fixed;
+  background-color: var(--brand-bg);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  background-color: var(--brand-bg);
+  background-image: 
+    radial-gradient(circle at 50% 0%, rgba(139, 225, 47, 0.08) 0%, transparent 50%),
+    radial-gradient(circle at 80% 100%, rgba(139, 225, 47, 0.03) 0%, transparent 40%);
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  position: fixed;
+  color: #f9fafb;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  inset: 0;
+  background-color: transparent;
+}
+
+/* Typography refinements */
+h1, h2, h3, .font-display {
+  font-family: 'Space Grotesk', sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.font-heading {
+  font-family: 'Anton', sans-serif;
+  letter-spacing: 0.03em;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  max-width: 56rem;
+  margin: 0 auto;
+  background-color: transparent;
+  overflow: hidden;
+}
+
+.layout-static {
+  flex-shrink: 0;
+  z-index: 50;
+  position: relative;
+}
+
+.layout-scrollable {
+  flex-grow: 1;
+  overflow-y: auto; 
+  overflow-x: hidden;
+  position: relative;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: none;
+  touch-action: pan-y;
+  padding-bottom: calc(env(safe-area-inset-bottom) + 90px);
+}
+
+/* Custom Scrollbar */
+.layout-scrollable::-webkit-scrollbar {
+  width: 4px;
+}
+.layout-scrollable::-webkit-scrollbar-track {
+  background: transparent;
+}
+.layout-scrollable::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+.layout-scrollable::-webkit-scrollbar-thumb:hover {
+  background: var(--brand-accent);
+}
+
+/* Hardware & Glass details */
+.hardware-grid {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.glass-panel {
+  background: rgba(18, 18, 22, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--brand-border);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-panel:hover {
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+.glass-panel-glow {
+  background: rgba(22, 20, 24, 0.85);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(139, 225, 47, 0.25);
+  box-shadow: 0 0 25px rgba(139, 225, 47, 0.15);
+}
+
+/* Input styling */
+input, textarea {
+  background: rgba(0, 0, 0, 0.4) !important;
+  border: 1px solid var(--brand-border) !important;
+  color: white !important;
+  border-radius: 0.75rem !important;
+  -webkit-user-select: text !important;
+  user-select: text !important;
+  pointer-events: auto !important;
+  font-size: 16px !important;
+  transition: all 0.2s ease !important;
+}
+
+input:focus, textarea:focus {
+  border-color: var(--brand-accent) !important;
+  box-shadow: 0 0 12px var(--brand-accent-glow) !important;
+  outline: none;
+  background: rgba(0, 0, 0, 0.6) !important;
+}
+
+/* Bottoni Premium */
+.btn-primary {
+  background: var(--brand-accent);
+  color: #000000;
+  font-weight: 900;
+  box-shadow: 0 4px 20px rgba(139, 225, 47, 0.35);
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 25px rgba(139, 225, 47, 0.5);
+}
+
+.btn-primary:active {
+  transform: translateY(1px);
+  box-shadow: 0 2px 10px rgba(139, 225, 47, 0.3);
+}
+
+/* Animations */
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.4; transform: scale(1); }
+  50% { opacity: 0.8; transform: scale(1.05); }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 3s infinite ease-in-out;
+}
+
+
+
+/* Testo scuro sui pulsanti pieni con accento verde (contrasto) */
+.bg-brand-accent:not([class*="bg-brand-accent/"]) { color: #0A0A0C !important; }

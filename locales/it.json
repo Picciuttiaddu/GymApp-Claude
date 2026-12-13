@@ -1,0 +1,480 @@
+
+{
+  "common": {
+    "save": "Salva",
+    "cancel": "Annulla",
+    "edit": "Modifica",
+    "customize": "Personalizza",
+    "delete": "Elimina",
+    "add": "Aggiungi",
+    "close": "Chiudi",
+    "day": "Giorno",
+    "reps": "Ripetizioni",
+    "notes": "Note",
+    "title": "Titolo",
+    "description": "Descrizione",
+    "exercises": "Esercizi",
+    "weightKg": "Kg",
+    "retry": "Riprova"
+  },
+  "days": {
+    "monday": "Lunedì",
+    "tuesday": "Martedì",
+    "wednesday": "Mercoledì",
+    "thursday": "Giovedì",
+    "friday": "Venerdì",
+    "saturday": "Sabato",
+    "sunday": "Domenica"
+  },
+  "dayAbbr": {
+    "monday": "Lun",
+    "tuesday": "Mar",
+    "wednesday": "Mer",
+    "thursday": "Gio",
+    "friday": "Ven",
+    "saturday": "Sab",
+    "sunday": "Dom"
+  },
+  "app": {
+    "footer": "Scheda Allenamento",
+    "toastWorkoutSaved": "Allenamento salvato con successo!"
+  },
+  "bottomNav": {
+    "home": "Allenamento",
+    "stats": "Statistiche",
+    "history": "Cronologia",
+    "settings": "Altro",
+    "nutrition": "Nutrizione"
+  },
+  "gemini": {
+    "prompt": "Fornisci un'analisi dettagliata e incoraggiante della seguente sessione di allenamento. Il tuo tono deve essere quello di un personal trainer esperto e motivante. Basa la tua analisi esclusivamente sui dati forniti. \n\nEcco la struttura del report che riceverai:\n- Riepilogo Sessione: Data, durata.\n- Metriche Globali: Volume totale, serie, ripetizioni, sollevamento più pesante.\n- Dettaglio Esercizi: Serie, volume, peso massimo e confronto con la sessione precedente.\n- Note Personali: Sensazioni dell'atleta.\n\nLa tua analisi dovrebbe includere:\n1. Un commento generale sulla performance (volume, intensità) basato sulle metriche globali.\n2. Un'analisi specifica per ogni esercizio, commentando i progressi (o la stabilità) rispetto alla sessione precedente.\n3. Due suggerimenti pratici e specifici per migliorare nella prossima sessione (es. 'Prova ad aumentare il peso di 1kg sulla Panca Piana' o 'Concentrati sulla fase eccentrica nello Squat').\n4. Una breve raccomandazione nutrizionale post-allenamento basata sul tipo di sessione (es. PUSH, PULL, LOWER).\n\nEcco i dati dell'allenamento:\n\n{{sessionData}}"
+  },
+  "dashboard": {
+    "progressSummary": "Riepilogo progressi",
+    "editTitle": "Modifica titolo",
+    "homeView": "Vista Home",
+    "customizeView": "Personalizza vista",
+    "viewTitle": {
+      "week": "Statistiche Settimanali",
+      "month": "Statistiche Mensili",
+      "year": "Statistiche Annuali",
+      "schedule": "Struttura Settimanale"
+    },
+    "stats": {
+      "workouts": "Allenamenti",
+      "totalVolume": "Volume Totale",
+      "avgSessionVolume": "Media Sessione",
+      "nextWorkout": "Prossimo",
+      "vsLastWeek": "vs sett. scorsa",
+      "vsLastMonth": "vs mese scorso"
+    },
+    "startWorkout": {
+      "title": "Inizia Allenamento",
+      "addDay": "+ Aggiungi Giorno",
+      "confirmDeleteDay": "Sei sicuro di voler eliminare l'allenamento di {{dayName}}?",
+      "addExercise": "+ Aggiungi Esercizio",
+      "confirmDeleteExercise": "Sei sicuro di voler eliminare questo esercizio?"
+    },
+    "history": {
+      "title": "Cronologia Allenamenti",
+      "saveNote": "Salva Nota",
+      "editNote": "Modifica Nota",
+      "addNote": "Aggiungi Nota",
+      "noNote": "Nessuna nota per questa sessione.",
+      "noHistory": "Nessun allenamento ancora registrato.",
+      "noHistorySub": "Completa il tuo primo allenamento per vederlo qui.",
+      "duration": "Durata"
+    },
+    "progressChart": {
+      "title": "Volume Ultimi 7 Giorni",
+      "noData": "Nessun allenamento negli ultimi 7 giorni",
+      "noDataSub": "Registra un allenamento per iniziare a vedere i tuoi progressi."
+    }
+  },
+  "historyView": {
+    "title": "Cronologia Allenamenti",
+    "confirmDelete": "Sei sicuro di voler eliminare questa sessione di allenamento? L'azione è irreversibile.",
+    "deleteSuccess": "Sessione eliminata con successo.",
+    "analyzeAi": "Analizza con AI",
+    "defaultTitle": "Sessione",
+    "noSessions": "Nessun allenamento registrato",
+    "notesPlaceholder": "Aggiungi note sulla sessione...",
+    "volume": "Volume",
+    "sets": "Serie",
+    "exercises": "Esercizi",
+    "bodyWeight": "Peso"
+  },
+  "settingsView": {
+    "title": "Impostazioni e Altro",
+    "credits": {
+      "title": "Crediti",
+      "poweredBy": "Realizzato con Gemini"
+    },
+    "debug": {
+      "title": "Opzioni Sviluppatore",
+      "description": "Queste opzioni sono per testare l'app. L'uso cancellerà i tuoi dati attuali.",
+      "generateButton": "Genera 90 Giorni di Dati Falsi",
+      "resetButton": "Reset Completo App",
+      "confirmGenerate": "Sei sicuro? Questo sostituirà tutti i dati di allenamento esistenti con dati di test.",
+      "generateSuccess": "Dati di test generati con successo!"
+    },
+    "backup": {
+      "title": "Backup & Ripristino",
+      "description": "Salva un file con tutti i dati dell'app (allenamenti, obiettivi, impostazioni) da conservare su Google Drive o altrove. Puoi ripristinare i dati da questo file in qualsiasi momento.",
+      "openDrive": "Apri Google Drive per salvare il file",
+      "backupButton": "Crea Backup su File",
+      "restoreButton": "Ripristina da File",
+      "restoreConfirm": "Sei sicuro di voler ripristinare i dati da questo file? Tutti i dati attuali verranno sovrascritti.",
+      "restoreSuccess": "Dati ripristinati con successo! L'app verrà ricaricata.",
+      "restoreError": "File di backup non valido o corrotto. Impossibile ripristinare i dati.",
+      "backupSuccess": "Backup esportato con successo!",
+      "backupError": "Creazione del backup fallita.",
+      "restoreOptions": {
+        "title": "Opzioni di Ripristino",
+        "description": "Il file di backup contiene diversi tipi di dati. Scegli cosa vuoi ripristinare.",
+        "settingsLabel": "Piani di Allenamento e Impostazioni",
+        "settingsDescription": "Ripristina gli esercizi, gli obiettivi, i promemoria e le impostazioni dell'interfaccia.",
+        "historyLabelMerge": "Unisci Cronologia Allenamenti",
+        "historyDescriptionMerge": "Aggiunge gli allenamenti dal backup alla cronologia attuale. Gli allenamenti recenti non verranno cancellati.",
+        "confirmButton": "Ripristina"
+      }
+    },
+    "export": {
+      "title": "Esporta Report",
+      "description": "Scegli l'intervallo di tempo per scaricare il tuo diario di allenamento in formato CSV.",
+      "buttonWeekly": "Report Settimanale",
+      "buttonMonthly": "Report Mensile",
+      "buttonDaily": "Report Giornaliero",
+      "noData": "Nessun dato di allenamento da esportare."
+    }
+  },
+  "statistics": {
+    "title": "Statistiche",
+    "personalRecords": "Record Personali (PR)",
+    "personalRecordsTitle": "Record Personali (PR)",
+    "noPrs": "Registra i tuoi primi allenamenti per sbloccare i Record Personali!",
+    "totalWorkouts": "Allenamenti",
+    "totalDuration": "Durata Totale",
+    "avgDuration": "Durata Media",
+    "totalVolume": "Volume Totale",
+    "avgVolume": "Volume Medio",
+    "totalSets": "Serie Totali",
+    "totalReps": "Ripetizioni Totali",
+    "avgRepsPerSet": "Media Reps / Serie",
+    "avgSetsPerWorkout": "Media Serie / Seduta",
+    "avgWeight": "Peso Medio",
+    "maxWeight": "Peso Massimo",
+    "maxReps": "Ripetizioni Massime",
+    "maxSets": "Serie per Seduta",
+    "repsProgress": "Progressi Ripetizioni & Serie",
+    "chartTitleDaily": "Andamento Volume Giornaliero",
+    "chartTitleWeekly": "Progressi Settimanali",
+    "chartMetricVolume": "Volume (kg)",
+    "chartMetricReps": "Ripetizioni Totali",
+    "chartMetricSets": "Serie Totali",
+    "chartMetricAvgReps": "Reps Medie per Serie",
+    "weekOf": "Settimana del",
+    "noData": "Nessun dato di allenamento nel periodo selezionato.",
+    "subtextAvg": "Media",
+    "subtextMax": "Max",
+    "subtextPerSet": "/ serie",
+    "subtextPerWorkout": "/ allenamento",
+    "frequency": "Frequenza",
+    "sessionsPerWeek": "sessioni / sett.",
+    "tonnage": "Tonnellate",
+    "streak": "Streak",
+    "weeks": "settimane",
+    "tabs": {
+      "overview": "Panoramica",
+      "exercises": "Progressione Esercizi",
+      "muscles": "Gruppi Muscolari",
+      "records": "Hall of Fame PR",
+      "bodyweight": "Peso Corporeo"
+    },
+    "dualLanguage": {
+      "toggle": "Lingua",
+      "dual": "Bilingue (ITA / ENG)",
+      "it": "Italiano (IT)",
+      "en": "English (EN)"
+    },
+    "dateRanges": {
+      "week": "7 Giorni",
+      "oneMonth": "1 Mese",
+      "threeMonths": "3 Mesi",
+      "sixMonths": "6 Mesi",
+      "oneYear": "1 Anno",
+      "all": "Tutto"
+    },
+    "comparison": {
+      "vsPrior": "rispetto al periodo precedente",
+      "increased": "in aumento",
+      "decreased": "in calo",
+      "steady": "stabile",
+      "repsDelta": "ripetizioni",
+      "setsDelta": "serie"
+    },
+    "insights": {
+      "title": "Analisi & Insight",
+      "topExercise": "Esercizio più frequente",
+      "dominantMuscle": "Focus muscolare dominante",
+      "peakSession": "Sessione record",
+      "avgIntensity": "RPE / Intensità media",
+      "repsCapacity": "Capacità lavoro ripetizioni",
+      "setsCapacity": "Volume medio serie settimanali"
+    },
+    "exerciseProgression": {
+      "title": "Progressione Esercizio",
+      "selectExercise": "Seleziona esercizio...",
+      "searchPlaceholder": "Cerca esercizio...",
+      "estimated1rm": "Stima 1RM",
+      "maxWeight": "Peso Massimo",
+      "maxReps": "Ripetizioni Massime",
+      "totalSets": "Serie Totali",
+      "sessionVolume": "Volume Sessione",
+      "allTimeBest": "Miglior Carico",
+      "maxRepsRecord": "Record Ripetizioni",
+      "maxSetsRecord": "Max Serie / Seduta",
+      "best1rm": "Miglior 1RM Stimato",
+      "totalSessions": "Sessioni Totali",
+      "totalVolume": "Volume Totale",
+      "bestSet": "Miglior Serie",
+      "historyTitle": "Dettaglio Sessioni & Progresso",
+      "noExerciseData": "Nessuna sessione registrata per questo esercizio.",
+      "repsProgressionNotice": "Progresso reps registrato su questa sessione"
+    },
+    "muscles": {
+      "title": "Distribuzione Volume per Gruppo Muscolare",
+      "sets": "Serie Eseguite",
+      "reps": "Ripetizioni Totali",
+      "volume": "Volume (kg)",
+      "share": "Percentuale sul totale",
+      "splitBalance": "Bilanciamento Sessioni Upper / Lower",
+      "upper": "Upper Body",
+      "lower": "Lower Body",
+      "names": {
+        "Petto": "Petto",
+        "Dorso": "Dorso",
+        "Gambe": "Gambe",
+        "Spalle": "Spalle",
+        "Braccia": "Braccia",
+        "Polpacci & Core": "Polpacci & Core"
+      }
+    },
+    "records": {
+      "title": "Trophy Room & PR",
+      "all": "Tutti",
+      "search": "Cerca tra i tuoi PR...",
+      "recentBadge": "Nuovo PR!",
+      "typeWeight": "Record Peso (kg)",
+      "typeReps": "Record Ripetizioni",
+      "typeVolume": "Record Volume",
+      "estimated1rmLabel": "1RM Stimato",
+      "bestRepsLabel": "Max Reps",
+      "bestSetLabel": "Miglior Serie",
+      "dateLabel": "Data Record",
+      "empty": "Nessun record trovato per questo filtro."
+    },
+    "bodyweight": {
+      "title": "Andamento Peso Corporeo",
+      "current": "Ultimo Peso",
+      "starting": "Peso Iniziale",
+      "delta": "Variazione Netta",
+      "min": "Minimo",
+      "max": "Massimo",
+      "noData": "Nessun peso corporeo registrato",
+      "tip": "Registra il tuo peso mattutino o post-allenamento nella schermata di allenamento per tracciare i tuoi progressi di composizione corporea!"
+    },
+    "share": {
+      "copySummary": "Copia Riepilogo",
+      "copied": "Riepilogo statistiche copiato!"
+    }
+  },
+  "workoutView": {
+    "addNotes": "Note dell'allenamento",
+    "notesPlaceholder": "Come ti sei sentito? Hai notato miglioramenti?...",
+    "completeWorkout": "Completa Allenamento",
+    "autoSave": "Salvataggio automatico...",
+    "progressSaved": "Progressi salvati",
+    "confirmComplete": "Sei sicuro di voler completare e salvare l'allenamento?",
+    "confirmExit": "Allenamento in corso. Sei sicuro di voler uscire? I progressi non salvati andranno persi.",
+    "startWorkout": "Inizia Allenamento",
+    "startWorkoutPrompt": "Premi per avviare il cronometro.",
+    "deloadToggle": "Settimana 4: Scarico (½ serie)",
+    "deloadActive": "Modalità Scarico · metà serie, niente cedimento",
+    "summarySets": "Serie completate",
+    "summaryVolume": "Volume stimato",
+    "bodyWeight": {
+      "title": "Dati Contestuali",
+      "placeholder": "Peso Corporeo Mattutino"
+    }
+  },
+  "exerciseCard": {
+    "showInfo": "Mostra dettagli per {{exerciseName}}",
+    "showHistory": "Mostra storico per {{exerciseName}}",
+    "swapExercise": "Sostituisci/Modifica {{exerciseName}}",
+    "addSet": "Aggiungi Serie",
+    "removeSet": "Rimuovi Serie",
+    "lastTime": "Ultima volta",
+    "noData": "Nessun dato",
+    "copySets": "Copia carichi",
+    "copiedToast": "Carichi copiati per {{day}}!",
+    "planNotes": "Note scheda:",
+    "setsUnit": "SERIE",
+    "progress": "Progresso",
+    "vsLastSession": "vs ultima sessione",
+    "setsCompleted": "{{completed}} / {{total}} serie completate",
+    "rpe": {
+      "title": "RPE / Intensità (1-10)",
+      "placeholder": "Es. 8.5"
+    },
+    "exerciseNotes": {
+      "title": "Note Esercizio",
+      "placeholder": "Problemi tecnici, dolori, sensazioni..."
+    }
+  },
+  "timer": {
+    "totalTime": "Tempo",
+    "startRest": "Avvia Recupero",
+    "stopRest": "Ferma",
+    "restInProgress": "Recupero...",
+    "restComplete": "Recupero Finito!",
+    "timesUp": "Tempo Scaduto!"
+  },
+  "goals": {
+    "title": "Obiettivi",
+    "add": "Aggiungi",
+    "edit": "Modifica",
+    "delete": "Elimina",
+    "confirmDelete": "Sei sicuro di voler eliminare questo obiettivo?",
+    "noGoals": "Nessun obiettivo impostato.",
+    "noGoalsSub": "Crea un nuovo obiettivo per iniziare."
+  },
+  "goalEditModal": {
+    "addTitle": "Aggiungi Nuovo Obiettivo",
+    "editTitle": "Modifica Obiettivo",
+    "goalTitle": "Titolo Obiettivo",
+    "goalTitlePlaceholder": "Es. Panca Piana 100kg",
+    "currentValue": "Valore Attuale",
+    "targetValue": "Valore Obiettivo",
+    "save": "Salva Obiettivo",
+    "errorTargetValue": "Il valore obiettivo deve essere maggiore del valore attuale."
+  },
+  "layoutModal": {
+    "title": "Personalizza Dashboard",
+    "description": "Scegli quali sezioni visualizzare nella schermata principale.",
+    "done": "Fatto",
+    "sections": {
+      "stats": "Statistiche Rapide",
+      "goals": "Obiettivi",
+      "startWorkout": "Piani di Allenamento",
+      "reminders": "Promemoria",
+      "history": "Cronologia Recente",
+      "progressChart": "Grafico Volume Settimanale"
+    }
+  },
+  "reminders": {
+    "title": "Promemoria Allenamento",
+    "enable": "Abilita Promemoria",
+    "permissionStatus": "Stato Permessi Notifiche:",
+    "statusGranted": "Concessi",
+    "statusDenied": "Negati",
+    "statusDefault": "Da richiedere",
+    "timeFor": "Orario per {{day}}",
+    "notSupported": "Le notifiche non sono supportate su questo browser.",
+    "deniedHelp": "Hai bloccato le notifiche. Per abilitarle, devi modificare le impostazioni del tuo browser per questo sito."
+  },
+  "notifications": {
+    "title": "È ora di allenarsi: {{day}}!",
+    "body": "Il tuo allenamento è programmato per le {{time}}. Non mancare!"
+  },
+  "aiCoachModal": {
+    "title": "Analisi AI del tuo allenamento",
+    "completedTitle": "Allenamento Completato!",
+    "loading": "Il Coach AI sta analizzando la tua performance...",
+    "error": "Si è verificato un errore durante l'analisi. Riprova più tardi.",
+    "errorOffline": "Connessione internet assente. Riprova quando sei online.",
+    "noData": "Nessun dato di allenamento da analizzare."
+  },
+  "exerciseInfoModal": {
+    "title": "Dettagli Esercizio",
+    "instructions": "Istruzioni di Esecuzione",
+    "muscles": "Muscoli Coinvolti",
+    "generatedByAI": "Informazioni generate da Gemini",
+    "error": "Impossibile caricare i dettagli. Riprova più tardi.",
+    "promptAI": "Fornisci una descrizione chiara e concisa e un elenco dei principali muscoli coinvolti per l'esercizio '{{exerciseName}}'. Rispondi solo in formato JSON con i campi 'instructions' (string) e 'muscles' (array of strings)."
+  },
+  "exerciseEditModal": {
+    "addTitle": "Aggiungi Esercizio",
+    "editTitle": "Modifica Esercizio",
+    "name": "Nome Esercizio",
+    "namePlaceholder": "Es. Panca piana",
+    "sets": "Serie",
+    "repsPlaceholder": "Es. 8-12",
+    "rest": "Recupero",
+    "restPlaceholder": "Es. 90s",
+    "focus": "Focus/Note",
+    "icon": "Icona",
+    "searchWithAI": "Cerca Icona con AI",
+    "searching": "Ricerca...",
+    "errorEnterName": "Inserisci un nome per l'esercizio prima di cercare.",
+    "errorGeneration": "Errore nella generazione delle icone.",
+    "suggestedResults": "Risultati suggeriti",
+    "selectIcon": "Seleziona icona {{icon}}",
+    "promptAI": "Dato il nome dell'esercizio '{{exerciseName}}', fornisci un elenco di 3-5 parole chiave pertinenti per la ricerca di un'icona. Le parole chiave dovrebbero essere semplici, in inglese e rappresentare l'attrezzatura o l'azione principale. Esempi: per 'Panca Piana con Bilanciere', le parole chiave potrebbero essere 'bench-press', 'barbell', 'chest'. Per 'Alzate Laterali', le parole chiave potrebbero essere 'lateral-raise', 'dumbbell', 'shoulder'. Rispondi solo in formato JSON con una singola chiave 'keywords' che è un array di stringhe.",
+    "variationsTitle": "Varianti / Attrezzi",
+    "variationsOptional": "(Opzionale)",
+    "addVariation": "+ Aggiungi Variante",
+    "variationPlaceholder": "Variante {{index}}",
+    "removeVariationLabel": "Rimuovi variante {{index}}"
+  },
+  "chartModal": {
+    "title": "Andamento Storico",
+    "maxWeight": "Peso Max (kg)",
+    "avgReps": "Rep Medie",
+    "movingAvgWeight": "Media Mobile Peso",
+    "movingAvgReps": "Media Mobile Reps",
+    "insufficientData": "Dati insufficienti per visualizzare il grafico.",
+    "session": "Sessione",
+    "weightLabel": "Peso (kg)",
+    "repsLabel": "Reps",
+    "dateFilter": {
+      "all": "Tutti",
+      "lastMonth": "Ultimo Mese",
+      "lastYear": "Ultimo Anno"
+    }
+  },
+  "resetModal": {
+    "title": "Conferma Reset Totale",
+    "warning": "ATTENZIONE! Questa azione è irreversibile e cancellerà TUTTI i dati: cronologia, piani di allenamento, obiettivi e impostazioni.",
+    "holdToConfirm": "Tieni Premuto per Resettare",
+    "confirmed": "Confermato..."
+  },
+   "nutritionView": {
+    "title": "Piano Nutrizionale",
+    "editPlan": "Modifica Piano",
+    "saveChanges": "Salva",
+    "activity": "Attività del Giorno",
+    "breakfast": "Colazione",
+    "lunch": "Pranzo",
+    "dinner": "Cena",
+    "snack": "Spuntino",
+    "noSnack": "Nessuno spuntino previsto.",
+    "snackPlaceholder": "Descrivi lo spuntino...",
+    "breakfastPlaceholder": "Descrivi la colazione...",
+    "dayType": {
+      "ON": "GIORNO ON",
+      "OFF": "GIORNO OFF",
+      "REST": "RIPOSO"
+    }
+  },
+  "plateCalculator": {
+      "title": "Calcolatore Dischi",
+      "targetWeight": "Peso Totale (kg)",
+      "barWeight": "Peso Bilanciere",
+      "perSide": "Per Lato",
+      "emptyBar": "Bilanciere Vuoto",
+      "remainder": "Nota: mancano {{weight}} kg per raggiungere il peso esatto",
+      "tooLight": "Peso troppo leggero per questo bilanciere",
+      "enterWeight": "Inserisci un peso valido"
+  }
+}

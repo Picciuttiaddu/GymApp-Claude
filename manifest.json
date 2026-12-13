@@ -1,0 +1,19 @@
+{
+  "name": "La Scheda Di Giuseppe",
+  "short_name": "Scheda",
+  "description": "Un'app per monitorare i tuoi allenamenti PUSH/PULL/LOWER in palestra.",
+  "start_url": "/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "minimal-ui"],
+  "background_color": "#111827",
+  "theme_color": "#111827",
+  "orientation": "portrait",
+  "categories": ["fitness", "lifestyle"],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

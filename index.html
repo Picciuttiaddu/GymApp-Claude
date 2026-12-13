@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>La Scheda Di Giuseppe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#0A0A0B">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            display: ['Space Grotesk', 'sans-serif'],
+            heading: ['Anton', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+          },
+          colors: {
+            brand: {
+              bg: '#0A0A0B',
+              card: '#141416',
+              accent: '#8BE12F',
+              'accent-dim': 'rgba(139, 225, 47, 0.1)',
+              border: 'rgba(255, 255, 255, 0.06)',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+  <script>
+    // Clean up any stale service workers in dev environment
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.getRegistrations().then(function(registrations) {
+        for (let registration of registrations) {
+          registration.unregister();
+        }
+      });
+    }
+
+    // --- UPDATED GUARDIAN SCRIPT V11 (CRASH PROTECTION) ---
+    (function() {
+      var touchStartY = 0;
+      var activeOptions = { passive: false };
+
+      document.addEventListener('touchstart', function(e) {
+        touchStartY = e.touches[0].clientY;
+      }, { passive: true }); // Cambiato in passive: true per evitare lag
+
+      document.addEventListener('touchmove', function(e) {
+        var el = e.target;
+        
+        // PROTEZIONE CRASH: Se il tocco avviene su qualcosa che non è dentro il nostro #root,
+        // (come i popup di WebIntoApp), ignoriamo completamente il blocco dello scroll.
+        if (!document.getElementById('root').contains(el)) {
+          return;
+        }
+
+        // Permetti sempre interazione con input
+        if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA' || el.isContentEditable) {
+          return; 
+        }
+
+        var touchY = e.touches[0].clientY;
+        var touchDiff = touchY - touchStartY;
+        
+        // Risaliamo l'albero DOM per trovare l'elemento scrollabile
+        while (el && el !== document.body && el !== document.documentElement) {
+          var style = window.getComputedStyle(el);
+          var overflowY = style.overflowY;
+          var isScrollable = (overflowY === 'auto' || overflowY === 'scroll');
+          var canScroll = el.scrollHeight > el.clientHeight + 1;
+
+          if (isScrollable && canScroll) {
+            var scrollTop = el.scrollTop;
+            var maxScroll = el.scrollHeight - el.clientHeight;
+
+            // Impedisce il rimbalzo (e il refresh) solo ai limiti estremi
+            if (scrollTop <= 0 && touchDiff > 0) {
+              if (e.cancelable) e.preventDefault();
+              return;
+            }
+            if (scrollTop >= maxScroll && touchDiff < 0) {
+              if (e.cancelable) e.preventDefault();
+              return;
+            }
+            
+            // Se stiamo scrollando dentro l'area, fermiamo la propagazione al document
+            e.stopPropagation();
+            return;
+          }
+          el = el.parentElement;
+        }
+
+        // Se arriviamo qui, il tocco non è su un'area scrollabile valida
+        if (e.cancelable && Math.abs(touchDiff) > 5) {
+          e.preventDefault();
+        }
+
+      }, activeOptions);
+    })();
+  </script>
+</body>
+</html>

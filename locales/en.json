@@ -1,0 +1,481 @@
+
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "customize": "Customize",
+    "delete": "Delete",
+    "add": "Add",
+    "close": "Close",
+    "day": "Day",
+    "reps": "Reps",
+    "notes": "Notes",
+    "title": "Title",
+    "description": "Description",
+    "exercises": "Exercises",
+    "weightKg": "Kg",
+    "retry": "Retry"
+  },
+  "days": {
+    "monday": "Monday",
+    "tuesday": "Tuesday",
+    "wednesday": "Wednesday",
+    "thursday": "Thursday",
+    "friday": "Friday",
+    "saturday": "Saturday",
+    "sunday": "Sunday"
+  },
+  "dayAbbr": {
+    "monday": "Mon",
+    "tuesday": "Tue",
+    "wednesday": "Wed",
+    "thursday": "Thu",
+    "friday": "Fri",
+    "saturday": "Sat",
+    "sunday": "Sun"
+  },
+  "app": {
+    "footer": "Workout Sheet",
+    "toastWorkoutSaved": "Workout saved successfully!"
+  },
+  "bottomNav": {
+    "home": "Workout",
+    "stats": "Statistics",
+    "history": "History",
+    "settings": "More",
+    "nutrition": "Nutrition"
+  },
+  "gemini": {
+    "prompt": "Provide a detailed and encouraging analysis of the following training session. Your tone should be that of an expert and motivating personal trainer. Base your analysis exclusively on the data provided.\n\nHere is the structure of the report you will receive:\n- Session Summary: Date, duration.\n- Global Metrics: Total volume, sets, reps, heaviest lift.\n- Exercise Details: Sets, volume, max weight, and comparison with the previous session.\n- Personal Notes: Athlete's feelings.\n\nYour analysis should include:\n1. A general comment on performance (volume, intensity) based on the global metrics.\n2. A specific analysis for each exercise, commenting on progress (or stability) compared to the previous session.\n3. Two practical and specific suggestions for improvement in the next session (e.g., 'Try increasing the weight by 1kg on the Bench Press' or 'Focus on the eccentric phase in the Squat').\n4. A brief post-workout nutritional recommendation based on the session type (e.g., PUSH, PULL, LOWER).\n\nHere is the workout data:\n\n{{sessionData}}"
+  },
+  "dashboard": {
+    "progressSummary": "Progress summary",
+    "editTitle": "Edit title",
+    "homeView": "Home View",
+    "customizeView": "Customize view",
+    "viewTitle": {
+      "week": "Weekly Stats",
+      "month": "Monthly Stats",
+      "year": "Annual Stats",
+      "schedule": "Weekly Structure"
+    },
+    "stats": {
+      "workouts": "Workouts",
+      "totalVolume": "Total Volume",
+      "avgSessionVolume": "Avg Session",
+      "nextWorkout": "Next",
+      "vsLastWeek": "vs last week",
+      "vsLastMonth": "vs last month"
+    },
+    "startWorkout": {
+      "title": "Start Workout",
+      "addDay": "+ Add Day",
+      "confirmDeleteDay": "Are you sure you want to delete the workout for {{dayName}}?",
+      "addExercise": "+ Add Exercise",
+      "confirmDeleteExercise": "Are you sure you want to delete this exercise?"
+    },
+    "history": {
+      "title": "Workout History",
+      "saveNote": "Save Note",
+      "editNote": "Edit Note",
+      "addNote": "Add Note",
+      "noNote": "No notes for this session.",
+      "noHistory": "No workouts recorded yet.",
+      "noHistorySub": "Complete your first workout to see it here.",
+      "duration": "Duration"
+    },
+    "progressChart": {
+      "title": "Volume Last 7 Days",
+      "noData": "No workouts in the last 7 days",
+      "noDataSub": "Log a workout to start seeing your progress."
+    }
+  },
+  "historyView": {
+    "title": "Workout History",
+    "confirmDelete": "Are you sure you want to delete this workout session? This action is irreversible.",
+    "deleteSuccess": "Session deleted successfully.",
+    "analyzeAi": "Analyze with AI",
+    "defaultTitle": "Session",
+    "noSessions": "No workouts logged yet",
+    "notesPlaceholder": "Add session notes...",
+    "volume": "Volume",
+    "sets": "Sets",
+    "exercises": "Exercises",
+    "bodyWeight": "Weight"
+  },
+  "settingsView": {
+    "title": "Settings & More",
+    "credits": {
+      "title": "Credits",
+      "poweredBy": "Powered by Gemini"
+    },
+    "debug": {
+      "title": "Developer Options",
+      "description": "These options are for testing the app. Using them will clear your current data.",
+      "generateButton": "Generate 90 Days of Fake Data",
+      "resetButton": "Full App Reset",
+      "confirmGenerate": "Are you sure? This will replace all existing workout data with test data.",
+      "confirmReset": "EXTREME WARNING! This action is irreversible and will delete ALL data: history, plans, goals, and settings. Do you want to proceed?",
+      "generateSuccess": "Test data generated successfully!"
+    },
+    "backup": {
+      "title": "Backup & Restore",
+      "description": "Save a file with all app data (workouts, goals, settings) to keep on Google Drive or elsewhere. You can restore data from this file at any time.",
+      "openDrive": "Open Google Drive to save the file",
+      "backupButton": "Create Backup to File",
+      "restoreButton": "Restore from File",
+      "restoreConfirm": "Are you sure you want to restore data from this file? All current data will be overwritten.",
+      "restoreSuccess": "Data restored successfully! The app will reload.",
+      "restoreError": "Invalid or corrupt backup file. Cannot restore data.",
+      "backupSuccess": "Backup exported successfully!",
+      "backupError": "Backup creation failed.",
+      "restoreOptions": {
+        "title": "Restore Options",
+        "description": "The backup file contains different types of data. Choose what you want to restore.",
+        "settingsLabel": "Workout Plans & Settings",
+        "settingsDescription": "Restores exercises, goals, reminders, and interface settings.",
+        "historyLabelMerge": "Merge Workout History",
+        "historyDescriptionMerge": "Adds workouts from the backup to your current history. Recent workouts will not be deleted.",
+        "confirmButton": "Restore"
+      }
+    },
+    "export": {
+      "title": "Export Report",
+      "description": "Download your entire workout history as a formatted journal CSV file, easy to read and analyze.",
+      "buttonWeekly": "Weekly Report",
+      "buttonMonthly": "Monthly Report",
+      "buttonDaily": "Daily Report",
+      "noData": "No workout data to export."
+    }
+  },
+  "statistics": {
+    "title": "Statistics",
+    "personalRecords": "Personal Records (PR)",
+    "personalRecordsTitle": "Personal Records (PR)",
+    "noPrs": "Log your first workouts to unlock Personal Records!",
+    "totalWorkouts": "Workouts",
+    "totalDuration": "Total Duration",
+    "avgDuration": "Avg Duration",
+    "totalVolume": "Total Volume",
+    "avgVolume": "Avg Volume",
+    "totalSets": "Total Sets",
+    "totalReps": "Total Reps",
+    "avgRepsPerSet": "Avg Reps / Set",
+    "avgSetsPerWorkout": "Avg Sets / Workout",
+    "avgWeight": "Avg Weight",
+    "maxWeight": "Max Weight",
+    "maxReps": "Max Reps",
+    "maxSets": "Sets per Session",
+    "repsProgress": "Reps & Sets Progress",
+    "chartTitleDaily": "Daily Volume Trend",
+    "chartTitleWeekly": "Weekly Progress",
+    "chartMetricVolume": "Volume (kg)",
+    "chartMetricReps": "Total Reps",
+    "chartMetricSets": "Total Sets",
+    "chartMetricAvgReps": "Avg Reps per Set",
+    "weekOf": "Week of",
+    "noData": "No workout data in the selected period.",
+    "subtextAvg": "Avg",
+    "subtextMax": "Max",
+    "subtextPerSet": "/ set",
+    "subtextPerWorkout": "/ workout",
+    "frequency": "Frequency",
+    "sessionsPerWeek": "sessions / wk",
+    "tonnage": "Tonnage",
+    "streak": "Streak",
+    "weeks": "weeks",
+    "tabs": {
+      "overview": "Overview",
+      "exercises": "Exercise Progression",
+      "muscles": "Muscle Groups",
+      "records": "Hall of Fame PR",
+      "bodyweight": "Body Weight"
+    },
+    "dualLanguage": {
+      "toggle": "Language",
+      "dual": "Bilingual (ITA / ENG)",
+      "it": "Italian (IT)",
+      "en": "English (EN)"
+    },
+    "dateRanges": {
+      "week": "7 Days",
+      "oneMonth": "1 Month",
+      "threeMonths": "3 Months",
+      "sixMonths": "6 Months",
+      "oneYear": "1 Year",
+      "all": "All Time"
+    },
+    "comparison": {
+      "vsPrior": "vs previous period",
+      "increased": "increased",
+      "decreased": "decreased",
+      "steady": "steady",
+      "repsDelta": "repetitions",
+      "setsDelta": "sets"
+    },
+    "insights": {
+      "title": "Analysis & Insights",
+      "topExercise": "Most frequent exercise",
+      "dominantMuscle": "Primary muscle focus",
+      "peakSession": "Peak volume session",
+      "avgIntensity": "Avg RPE / Intensity",
+      "repsCapacity": "Repetitions work capacity",
+      "setsCapacity": "Weekly average sets volume"
+    },
+    "exerciseProgression": {
+      "title": "Exercise Progression",
+      "selectExercise": "Select an exercise...",
+      "searchPlaceholder": "Search exercise...",
+      "estimated1rm": "Estimated 1RM",
+      "maxWeight": "Max Weight",
+      "maxReps": "Max Reps",
+      "totalSets": "Total Sets",
+      "sessionVolume": "Session Volume",
+      "allTimeBest": "All-Time Best Weight",
+      "maxRepsRecord": "Max Reps Record",
+      "maxSetsRecord": "Max Sets / Session",
+      "best1rm": "Best Est. 1RM",
+      "totalSessions": "Total Sessions",
+      "totalVolume": "Total Volume",
+      "bestSet": "Best Set",
+      "historyTitle": "Session History & Progress",
+      "noExerciseData": "No logged sessions for this exercise yet.",
+      "repsProgressionNotice": "Reps progression achieved on this session"
+    },
+    "muscles": {
+      "title": "Volume Distribution by Muscle Group",
+      "sets": "Sets Completed",
+      "reps": "Total Reps",
+      "volume": "Volume (kg)",
+      "share": "Share of total",
+      "splitBalance": "Upper / Lower Session Balance",
+      "upper": "Upper Body",
+      "lower": "Lower Body",
+      "names": {
+        "Petto": "Chest",
+        "Dorso": "Back",
+        "Gambe": "Legs",
+        "Spalle": "Shoulders",
+        "Braccia": "Arms",
+        "Polpacci & Core": "Calves & Core"
+      }
+    },
+    "records": {
+      "title": "Trophy Room & PRs",
+      "all": "All",
+      "search": "Search personal records...",
+      "recentBadge": "New PR!",
+      "typeWeight": "Weight PRs (kg)",
+      "typeReps": "Repetition PRs",
+      "typeVolume": "Volume PRs",
+      "estimated1rmLabel": "Est. 1RM",
+      "bestRepsLabel": "Max Reps",
+      "bestSetLabel": "Best Set",
+      "dateLabel": "Record Date",
+      "empty": "No records found for this filter."
+    },
+    "bodyweight": {
+      "title": "Body Weight Trend",
+      "current": "Latest Weight",
+      "starting": "Starting Weight",
+      "delta": "Net Change",
+      "min": "Minimum",
+      "max": "Maximum",
+      "noData": "No body weight entries recorded",
+      "tip": "Log your morning or post-workout body weight during your sessions to track body recomposition progress!"
+    },
+    "share": {
+      "copySummary": "Copy Summary",
+      "copied": "Statistics summary copied to clipboard!"
+    }
+  },
+  "workoutView": {
+    "addNotes": "Workout notes",
+    "notesPlaceholder": "How did you feel? Did you notice any improvements?...",
+    "completeWorkout": "Complete Workout",
+    "autoSave": "Autosaving...",
+    "progressSaved": "Progress saved",
+    "confirmComplete": "Are you sure you want to complete and save the workout?",
+    "confirmExit": "Workout in progress. Are you sure you want to exit? Unsaved progress will be lost.",
+    "startWorkout": "Start Workout",
+    "startWorkoutPrompt": "Press to start the timer.",
+    "deloadToggle": "Week 4: Deload (½ sets)",
+    "deloadActive": "Deload Mode · half sets, no failure",
+    "summarySets": "Completed sets",
+    "summaryVolume": "Estimated volume",
+    "bodyWeight": {
+      "title": "Contextual Data",
+      "placeholder": "Morning Body Weight"
+    }
+  },
+  "exerciseCard": {
+    "showInfo": "Show details for {{exerciseName}}",
+    "showHistory": "Show history for {{exerciseName}}",
+    "swapExercise": "Swap/Edit {{exerciseName}}",
+    "addSet": "Add Set",
+    "removeSet": "Remove Set",
+    "lastTime": "Last time",
+    "noData": "No data yet",
+    "copySets": "Copy loads",
+    "copiedToast": "Loads copied for {{day}}!",
+    "planNotes": "Plan notes:",
+    "setsUnit": "SETS",
+    "progress": "Progress",
+    "vsLastSession": "vs last session",
+    "setsCompleted": "{{completed}} / {{total}} sets completed",
+    "rpe": {
+      "title": "RPE / Effort (1-10)",
+      "placeholder": "e.g., 8.5"
+    },
+    "exerciseNotes": {
+      "title": "Exercise Notes",
+      "placeholder": "Technical issues, pains, feelings..."
+    }
+  },
+  "timer": {
+    "totalTime": "Time",
+    "startRest": "Start Rest",
+    "stopRest": "Stop",
+    "restInProgress": "Resting...",
+    "restComplete": "Rest Complete!",
+    "timesUp": "Time's Up!"
+  },
+  "goals": {
+    "title": "Goals",
+    "add": "Add",
+    "edit": "Edit",
+    "delete": "Delete",
+    "confirmDelete": "Are you sure you want to delete this goal?",
+    "noGoals": "No goals set.",
+    "noGoalsSub": "Create a new goal to get started."
+  },
+  "goalEditModal": {
+    "addTitle": "Add New Goal",
+    "editTitle": "Edit Goal",
+    "goalTitle": "Goal Title",
+    "goalTitlePlaceholder": "e.g., Bench Press 100kg",
+    "currentValue": "Current Value",
+    "targetValue": "Target Value",
+    "save": "Save Goal",
+    "errorTargetValue": "The target value must be greater than the current value."
+  },
+  "layoutModal": {
+    "title": "Customize Dashboard",
+    "description": "Choose which sections to display on the main screen.",
+    "done": "Done",
+    "sections": {
+      "stats": "Quick Stats",
+      "goals": "Goals",
+      "startWorkout": "Workout Plans",
+      "reminders": "Reminders",
+      "history": "Recent History",
+      "progressChart": "Weekly Volume Chart"
+    }
+  },
+  "reminders": {
+    "title": "Workout Reminders",
+    "enable": "Enable Reminders",
+    "permissionStatus": "Notification Permission Status:",
+    "statusGranted": "Granted",
+    "statusDenied": "Denied",
+    "statusDefault": "Default",
+    "timeFor": "Time for {{day}}",
+    "notSupported": "Notifications are not supported on this browser.",
+    "deniedHelp": "You have blocked notifications. To enable them, you must change your browser settings for this site."
+  },
+  "notifications": {
+    "title": "It's time to train: {{day}}!",
+    "body": "Your workout is scheduled for {{time}}. Don't miss it!"
+  },
+  "aiCoachModal": {
+    "title": "AI Analysis of Your Workout",
+    "completedTitle": "Workout Completed!",
+    "loading": "The AI Coach is analyzing your performance...",
+    "error": "An error occurred during the analysis. Please try again later.",
+    "errorOffline": "No internet connection. Try again when online.",
+    "noData": "No workout data to analyze."
+  },
+  "exerciseInfoModal": {
+    "title": "Exercise Details",
+    "instructions": "Execution Instructions",
+    "muscles": "Muscles Involved",
+    "generatedByAI": "Information generated by Gemini",
+    "error": "Could not load details. Please try again later.",
+    "promptAI": "Provide a clear and concise description and a list of the main muscles involved for the exercise '{{exerciseName}}'. Respond only in JSON format with the fields 'instructions' (string) and 'muscles' (array of strings)."
+  },
+  "exerciseEditModal": {
+    "addTitle": "Add Exercise",
+    "editTitle": "Edit Exercise",
+    "name": "Exercise Name",
+    "namePlaceholder": "e.g., Bench Press",
+    "sets": "Sets",
+    "repsPlaceholder": "e.g., 8-12",
+    "rest": "Rest",
+    "restPlaceholder": "e.g., 90s",
+    "focus": "Focus/Notes",
+    "icon": "Icon",
+    "searchWithAI": "Search Icon with AI",
+    "searching": "Searching...",
+    "errorEnterName": "Enter an exercise name before searching.",
+    "errorGeneration": "Error generating icons.",
+    "suggestedResults": "Suggested results",
+    "selectIcon": "Select icon {{icon}}",
+    "promptAI": "Given the exercise name '{{exerciseName}}', provide a list of 3-5 relevant keywords for searching for an icon. The keywords should be simple, in English, and represent the equipment or main action. Examples: for 'Bench Press with Barbell', keywords could be 'bench-press', 'barbell', 'chest'. For 'Lateral Raises', keywords could be 'lateral-raise', 'dumbbell', 'shoulder'. Respond only in JSON format with a single key 'keywords' which is an array of strings.",
+    "variationsTitle": "Variations / Equipment",
+    "variationsOptional": "(Optional)",
+    "addVariation": "+ Add Variation",
+    "variationPlaceholder": "Variation {{index}}",
+    "removeVariationLabel": "Remove variation {{index}}"
+  },
+  "chartModal": {
+    "title": "Historical Trend",
+    "maxWeight": "Max Weight (kg)",
+    "avgReps": "Avg Reps",
+    "movingAvgWeight": "Moving Avg Weight",
+    "movingAvgReps": "Moving Avg Reps",
+    "insufficientData": "Insufficient data to display the chart.",
+    "session": "Session",
+    "weightLabel": "Weight (kg)",
+    "repsLabel": "Reps",
+    "dateFilter": {
+      "all": "All",
+      "lastMonth": "Last Month",
+      "lastYear": "Last Year"
+    }
+  },
+  "resetModal": {
+    "title": "Confirm Full Reset",
+    "warning": "WARNING! This action is irreversible and will delete ALL data: workout history, plans, goals, and settings.",
+    "holdToConfirm": "Hold to Reset",
+    "confirmed": "Confirmed..."
+  },
+   "nutritionView": {
+    "title": "Nutrition Plan",
+    "editPlan": "Edit Plan",
+    "saveChanges": "Save",
+    "activity": "Day's Activity",
+    "breakfast": "Breakfast",
+    "lunch": "Lunch",
+    "dinner": "Dinner",
+    "snack": "Snack",
+    "noSnack": "No snack planned.",
+    "snackPlaceholder": "Describe the snack...",
+    "breakfastPlaceholder": "Describe the breakfast...",
+    "dayType": {
+      "ON": "ON DAY",
+      "OFF": "OFF DAY",
+      "REST": "REST"
+    }
+  },
+  "plateCalculator": {
+      "title": "Plate Calculator",
+      "targetWeight": "Total Weight (kg)",
+      "barWeight": "Bar Weight",
+      "perSide": "Per Side",
+      "emptyBar": "Empty Bar",
+      "remainder": "Note: missing {{weight}} kg to reach exact weight",
+      "tooLight": "Weight too light for this bar",
+      "enterWeight": "Enter valid weight"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "La Scheda Di Giuseppe",
+  "description": "App per il monitoraggio dell'allenamento di ricomposizione corporea (Upper/Lower 4 giorni + Corsa) e del piano nutrizionale personalizzato.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
